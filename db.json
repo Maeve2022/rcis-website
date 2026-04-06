@@ -1,0 +1,304 @@
+{
+  "schoolInfo": {
+    "name": "Rufo dela Cruz Integrated School",
+    "schoolId": "RDCIS-2025",
+    "type": "Integrated (Elem + SHS)",
+    "class": "Public — DepEd",
+    "principal": "Dr. [Principal Name]",
+    "curriculum": "K to 12 Basic Education",
+    "address": "[School Address]",
+    "phone": "(xxx) xxx-xxxx",
+    "email": "school@deped.gov.ph",
+    "vision": "We dream of Filipinos who passionately love their country and whose values and competencies enable them to realize their full potential and contribute meaningfully to building the nation.",
+    "mission": "To protect and promote the right of every Filipino to quality, equitable, culture-based, and complete basic education where students learn in a child-friendly, gender-sensitive, safe, and motivating environment."
+  },
+  "enrollment": {
+    "kindergarten": 95,
+    "grade1": 112,
+    "grade2": 108,
+    "grade3": 105,
+    "grade4": 95,
+    "grade5": 89,
+    "grade6": 83,
+    "grade7": 115,
+    "grade8": 112,
+    "grade9": 102,
+    "grade10": 91,
+    "grade11": 78,
+    "grade12": 62,
+    "stemCount": 48,
+    "abmCount": 35,
+    "humssCount": 37,
+    "tvlCount": 20
+  },
+  "quickLinks": [
+    {
+      "id": 1,
+      "label": "CMSS Portal",
+      "icon": "🖥️",
+      "url": "https://cmss.deped.gov.ph",
+      "sub": "Computerized Master List System"
+    },
+    {
+      "id": 2,
+      "label": "Examination Portal",
+      "icon": "📝",
+      "url": "https://your-exam-link.com",
+      "sub": "Exam schedules & results"
+    },
+    {
+      "id": 3,
+      "label": "MPS Results",
+      "icon": "📊",
+      "url": "https://your-mps-link.com",
+      "sub": "Mean Percentage Score data"
+    },
+    {
+      "id": 4,
+      "label": "SF10 — Permanent Record",
+      "icon": "📄",
+      "url": "https://your-sf10-link.com",
+      "sub": "School Form 10 records"
+    }
+  ],
+  "faculty": [
+    {
+      "id": 1,
+      "name": "Dr. [Principal Name]",
+      "role": "School Principal",
+      "dept": "admin",
+      "initial": "P"
+    },
+    {
+      "id": 2,
+      "name": "[Assistant Principal]",
+      "role": "Assistant Principal",
+      "dept": "admin",
+      "initial": "A"
+    },
+    {
+      "id": 3,
+      "name": "[Guidance Counselor]",
+      "role": "Guidance Counselor",
+      "dept": "admin",
+      "initial": "G"
+    },
+    {
+      "id": 4,
+      "name": "[Teacher Name]",
+      "role": "Master Teacher I",
+      "dept": "elementary",
+      "initial": "M"
+    },
+    {
+      "id": 5,
+      "name": "[Teacher Name]",
+      "role": "Teacher III",
+      "dept": "elementary",
+      "initial": "T"
+    },
+    {
+      "id": 6,
+      "name": "[Teacher Name]",
+      "role": "Teacher II",
+      "dept": "elementary",
+      "initial": "T"
+    },
+    {
+      "id": 7,
+      "name": "[Teacher Name]",
+      "role": "Master Teacher II",
+      "dept": "jhs",
+      "initial": "M"
+    },
+    {
+      "id": 8,
+      "name": "[Teacher Name]",
+      "role": "Teacher III",
+      "dept": "jhs",
+      "initial": "T"
+    },
+    {
+      "id": 9,
+      "name": "[Teacher Name]",
+      "role": "Teacher III",
+      "dept": "shs",
+      "initial": "T"
+    },
+    {
+      "id": 10,
+      "name": "[Teacher Name]",
+      "role": "Teacher II",
+      "dept": "shs",
+      "initial": "T"
+    },
+    {
+      "id": 11,
+      "name": "[Staff Name]",
+      "role": "School Registrar",
+      "dept": "support",
+      "initial": "R"
+    },
+    {
+      "id": 12,
+      "name": "[Staff Name]",
+      "role": "Librarian",
+      "dept": "support",
+      "initial": "L"
+    }
+  ],
+  "announcements": [
+    {
+      "id": 1,
+      "title": "Enrollment for SY 2025–2026 is Now Open!",
+      "excerpt": "All returning and new learners from Kindergarten to Grade 12 are welcome. Requirements: PSA Birth Certificate, Form 138, and Good Moral Certificate for transferees.",
+      "category": "Announcement",
+      "badge": "green",
+      "icon": "📌",
+      "date": "2025-04-01",
+      "featured": true
+    },
+    {
+      "id": 2,
+      "title": "Graduation Ceremony SY 2024–2025",
+      "excerpt": "Congratulations to all graduates! Ceremony is scheduled for March 28, 2025.",
+      "category": "Event",
+      "badge": "blue",
+      "icon": "🎓",
+      "date": "2025-03-20",
+      "featured": false
+    },
+    {
+      "id": 3,
+      "title": "4th Quarter Exams Schedule Released",
+      "excerpt": "The 4th Quarter examinations will be held on March 10–14, 2025.",
+      "category": "Memo",
+      "badge": "yellow",
+      "icon": "📝",
+      "date": "2025-03-05",
+      "featured": false
+    },
+    {
+      "id": 4,
+      "title": "Brigada Eskwela 2025 – Save the Date",
+      "excerpt": "Brigada Eskwela 2025 is scheduled for May 19–23, 2025. All parents, alumni, and community volunteers are encouraged to participate.",
+      "category": "Upcoming",
+      "badge": "yellow",
+      "icon": "🌳",
+      "date": "2025-03-01",
+      "featured": false
+    }
+  ],
+  "opcrf": [
+    {
+      "id": 1,
+      "kra": 1,
+      "kraTitle": "Instructional Leadership",
+      "indicator": "Percentage of teachers observed and given feedback",
+      "target": "100% observed at least twice per quarter",
+      "mov": "COT Records",
+      "weight": "15%",
+      "status": "On Track"
+    },
+    {
+      "id": 2,
+      "kra": 1,
+      "kraTitle": "Instructional Leadership",
+      "indicator": "LAC Sessions conducted per month",
+      "target": "At least 1 per month (minimum 10/year)",
+      "mov": "LAC Documentation",
+      "weight": "10%",
+      "status": "On Track"
+    },
+    {
+      "id": 3,
+      "kra": 1,
+      "kraTitle": "Instructional Leadership",
+      "indicator": "SLAC participation rate",
+      "target": "95% of teaching staff",
+      "mov": "Attendance Sheets",
+      "weight": "10%",
+      "status": "In Progress"
+    },
+    {
+      "id": 4,
+      "kra": 2,
+      "kraTitle": "Learning Outcomes",
+      "indicator": "Dropout Rate (Elementary)",
+      "target": "Reduce to ≤ 0.50%",
+      "mov": "BEIS Data",
+      "weight": "10%",
+      "status": "On Track"
+    },
+    {
+      "id": 5,
+      "kra": 2,
+      "kraTitle": "Learning Outcomes",
+      "indicator": "Dropout Rate (JHS)",
+      "target": "Reduce to ≤ 1.00%",
+      "mov": "BEIS Data",
+      "weight": "10%",
+      "status": "Needs Attention"
+    },
+    {
+      "id": 6,
+      "kra": 2,
+      "kraTitle": "Learning Outcomes",
+      "indicator": "Completion Rate (Grade 6)",
+      "target": "Achieve ≥ 98%",
+      "mov": "Form 137, Graduation Records",
+      "weight": "10%",
+      "status": "On Track"
+    },
+    {
+      "id": 7,
+      "kra": 2,
+      "kraTitle": "Learning Outcomes",
+      "indicator": "Completion Rate (Grade 10)",
+      "target": "Achieve ≥ 95%",
+      "mov": "Form 137, Graduation Records",
+      "weight": "10%",
+      "status": "In Progress"
+    },
+    {
+      "id": 8,
+      "kra": 2,
+      "kraTitle": "Learning Outcomes",
+      "indicator": "Mean Percentage Score (MPS)",
+      "target": "Increase by at least 5 points from baseline",
+      "mov": "PHIL-IRI, NAT Results",
+      "weight": "15%",
+      "status": "In Progress"
+    },
+    {
+      "id": 9,
+      "kra": 3,
+      "kraTitle": "School Management & Governance",
+      "indicator": "SIP implementation rate",
+      "target": "100% of SIP activities on schedule",
+      "mov": "SIP Monitoring Form, AIP",
+      "weight": "5%",
+      "status": "On Track"
+    },
+    {
+      "id": 10,
+      "kra": 3,
+      "kraTitle": "School Management & Governance",
+      "indicator": "MOOE utilization rate",
+      "target": "100% utilization with proper liquidation",
+      "mov": "Financial Reports",
+      "weight": "5%",
+      "status": "In Progress"
+    },
+    {
+      "id": 11,
+      "kra": 3,
+      "kraTitle": "School Management & Governance",
+      "indicator": "HPTA/SGC meetings conducted",
+      "target": "At least 4 general assembly meetings per year",
+      "mov": "Minutes of Meeting, Attendance",
+      "weight": "5%",
+      "status": "On Track"
+    }
+  ]
+}

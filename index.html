@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Rufo dela Cruz Integrated School</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Source+Sans+3:wght@300;400;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════
+     NAVIGATION
+══════════════════════════════════════════ -->
+<nav>
+  <a class="nav-brand" href="javascript:void(0)" onclick="showSection('home')">
+    <img src="images/logo.png" class="nav-logo" alt="Rufo dela Cruz Integrated School Logo"/>
+    <div class="nav-title-wrap">
+      <span class="nav-title-main">Rufo dela Cruz Integrated School</span>
+      <span class="nav-title-sub">Tubod, Lanao del Norte — DepEd Region X</span>
+    </div>
+  </a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="javascript:void(0)" onclick="showSection('home')">Home</a></li>
+    <li><a href="javascript:void(0)" onclick="showSection('about')">About Us</a></li>
+    <li><a href="javascript:void(0)" onclick="showSection('faculty')">Faculty &amp; Staff</a></li>
+    <li><a href="javascript:void(0)" onclick="showSection('opcrf')">OPCRF</a></li>
+    <li><a href="javascript:void(0)" onclick="showSection('data')">School Data</a></li>
+    <li><a href="javascript:void(0)" onclick="showSection('news')">News</a></li>
+    <li><a href="/admin" class="nav-admin-link">⚙ Admin</a></li>
+  </ul>
+  <button class="nav-toggle" id="navToggle" onclick="toggleNav()">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Loading Overlay -->
+<div id="loadingOverlay" class="loading-overlay">
+  <div class="loading-spinner"></div>
+  <p>Loading...</p>
+</div>
+
+<!-- ══════════════════════════════════════════
+     HOME
+══════════════════════════════════════════ -->
+<section id="home" class="active">
+
+  <!-- Hero Banner -->
+  <div class="hero-section">
+    <!-- Logo badges row -->
+    <div class="hero-logos">
+      <img src="images/deped-logo.webp" alt="DepEd Logo" class="hero-logo-img"/>
+      <img src="images/logo.png"        alt="School Logo" class="hero-logo-img hero-logo-main"/>
+      <img src="images/deped-ldn.png"   alt="Division of Lanao del Norte" class="hero-logo-img"/>
+    </div>
+    <div class="hero-badge">🏫 DepEd Region X — Division of Lanao del Norte</div>
+    <h1 class="hero-title">Rufo dela Cruz<br/><span>Integrated School</span></h1>
+    <p class="hero-sub">Founded 1922 · Tubod, Lanao del Norte<br/>Nurturing minds, building character, and shaping the future.</p>
+    <div class="hero-btns">
+      <a class="btn btn-primary" href="javascript:void(0)" onclick="showSection('about')">Discover Our School</a>
+      <a class="btn btn-outline" href="javascript:void(0)" onclick="showSection('news')">Latest News</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat"><div class="hero-stat-num" id="statTotal">—</div><div class="hero-stat-label">Enrolled Learners</div></div>
+      <div class="hero-stat"><div class="hero-stat-num" id="statFaculty">—</div><div class="hero-stat-label">Faculty &amp; Staff</div></div>
+      <div class="hero-stat"><div class="hero-stat-num">K–12</div><div class="hero-stat-label">Grade Levels</div></div>
+      <div class="hero-stat"><div class="hero-stat-num">1922</div><div class="hero-stat-label">Year Founded</div></div>
+    </div>
+  </div>
+
+  <!-- Quick Links -->
+  <div class="quick-links-section">
+    <div class="container">
+      <div class="quick-links-grid">
+        <div class="quick-link-card" onclick="showSection('about')">
+          <img src="images/school.png" class="quick-link-img" alt="About"/>
+          <div class="quick-link-title">About Us</div>
+          <div class="quick-link-sub">Vision, Mission &amp; Goals</div>
+        </div>
+        <div class="quick-link-card" onclick="showSection('faculty')">
+          <img src="images/faculty-icon.svg" class="quick-link-img" alt="Faculty"/>
+          <div class="quick-link-title">Faculty &amp; Staff</div>
+          <div class="quick-link-sub">Our dedicated educators</div>
+        </div>
+        <div class="quick-link-card" onclick="showSection('opcrf')">
+          <img src="images/stats-icon.svg" class="quick-link-img" alt="OPCRF"/>
+          <div class="quick-link-title">OPCRF</div>
+          <div class="quick-link-sub">Performance Targets</div>
+        </div>
+        <div class="quick-link-card" onclick="showSection('data')">
+          <img src="images/data-icon.svg" class="quick-link-img" alt="Data"/>
+          <div class="quick-link-title">School Data</div>
+          <div class="quick-link-sub">Enrollment &amp; statistics</div>
+        </div>
+        <div class="quick-link-card" onclick="showSection('news')">
+          <img src="images/news.svg" class="quick-link-img" alt="News"/>
+          <div class="quick-link-title">News &amp; Announcements</div>
+          <div class="quick-link-sub">Latest updates</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Announcement Ticker -->
+  <div class="announcement-ticker" id="tickerBar">
+    <img src="images/megaphone.png" alt="" style="height:20px;vertical-align:middle;margin-right:6px;"/>
+    Loading announcements...
+  </div>
+
+  <footer id="footerHome" class="site-footer"></footer>
+</section>
+
+<!-- ══════════════════════════════════════════
+     ABOUT US
+══════════════════════════════════════════ -->
+<section id="about">
+  <div class="page-hero">
+    <div class="breadcrumb">Home / About Us</div>
+    <h1>About Our School</h1>
+    <p>Learn about our history, values, and commitment to quality education</p>
+  </div>
+  <div class="container section-content">
+
+    <div class="about-grid reveal">
+      <div class="about-img-wrap">
+        <img src="images/school.png" class="about-img" alt="Rufo dela Cruz Integrated School"/>
+        <div class="about-tag">Founded 1922</div>
+      </div>
+      <div>
+        <div class="section-label">Who We Are</div>
+        <h2 class="section-title">A Legacy of Learning &amp; Excellence</h2>
+        <p class="section-text">Rufo dela Cruz Integrated School is a public educational institution under the Department of Education (DepEd) Region X, Division of Lanao del Norte. Located in Tubod, Lanao del Norte, the school has been a pillar of learning, hope, and opportunity since 1922.</p>
+        <p class="section-text">Serving both elementary and secondary learners, the school offers Kindergarten through Grade 12 under the K to 12 Basic Education Program, preparing students for higher education, employment, and lifelong learning.</p>
+        <div class="about-stat-row">
+          <div><div class="about-stat-num" id="aboutStatTotal">—</div><div class="about-stat-label">Total Enrollment</div></div>
+          <div><div class="about-stat-num">K–12</div><div class="about-stat-label">Grade Levels</div></div>
+          <div><div class="about-stat-num" id="aboutStatFaculty">—</div><div class="about-stat-label">Faculty &amp; Staff</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Logos row -->
+    <div class="reveal partner-logos">
+      <img src="images/deped-logo.webp"  alt="DepEd Philippines" title="DepEd Philippines"/>
+      <img src="images/logo.png"          alt="Rufo dela Cruz Integrated School" title="RDCIS"/>
+      <img src="images/deped-ldn.png"     alt="Division of Lanao del Norte" title="Division of Lanao del Norte"/>
+    </div>
+
+    <div class="vmg-cards reveal">
+      <div class="vmg-card">
+        <div class="vmg-card-icon">🎯</div>
+        <h3>Our Vision</h3>
+        <p id="schoolVision">Loading...</p>
+      </div>
+      <div class="vmg-card">
+        <div class="vmg-card-icon">📚</div>
+        <h3>Our Mission</h3>
+        <p id="schoolMission">Loading...</p>
+      </div>
+      <div class="vmg-card">
+        <div class="vmg-card-icon">⭐</div>
+        <h3>Core Values</h3>
+        <p>Guided by Maka-Diyos, Maka-tao, Makakalikasan, at Makabansa — instilling love of God, respect for others, care for the environment, and pride in being Filipino.</p>
+      </div>
+    </div>
+
+    <div class="reveal info-box">
+      <div class="section-label">School Information</div>
+      <h2 class="section-title">Basic Profile</h2>
+      <div class="info-grid" id="schoolInfoGrid">Loading...</div>
+    </div>
+
+  </div>
+  <footer id="footerAbout" class="site-footer"></footer>
+</section>
+
+<!-- ══════════════════════════════════════════
+     FACULTY & STAFF
+══════════════════════════════════════════ -->
+<section id="faculty">
+  <div class="page-hero">
+    <div class="breadcrumb">Home / Faculty &amp; Staff</div>
+    <h1>Faculty &amp; Staff</h1>
+    <p>Meet the dedicated educators and support staff of Rufo dela Cruz Integrated School</p>
+  </div>
+  <div class="container section-content">
+    <div class="faculty-filter reveal">
+      <button class="filter-btn active" onclick="filterFaculty('all',this)">All</button>
+      <button class="filter-btn" onclick="filterFaculty('admin',this)">Administration</button>
+      <button class="filter-btn" onclick="filterFaculty('elementary',this)">Elementary</button>
+      <button class="filter-btn" onclick="filterFaculty('jhs',this)">Junior High</button>
+      <button class="filter-btn" onclick="filterFaculty('shs',this)">Senior High</button>
+      <button class="filter-btn" onclick="filterFaculty('support',this)">Support Staff</button>
+    </div>
+    <div class="faculty-grid reveal" id="facultyGrid">
+      <div class="loading-card">Loading faculty...</div>
+    </div>
+  </div>
+  <footer id="footerFaculty" class="site-footer"></footer>
+</section>
+
+<!-- ══════════════════════════════════════════
+     OPCRF
+══════════════════════════════════════════ -->
+<section id="opcrf">
+  <div class="page-hero">
+    <div class="breadcrumb">Home / OPCRF</div>
+    <h1>OPCRF</h1>
+    <p>Office Performance Commitment and Review Form — SY 2025–2026</p>
+  </div>
+  <div class="container section-content">
+    <div class="opcrf-intro reveal">
+      <h2>📋 Office Performance Commitment and Review Form</h2>
+      <p>The OPCRF outlines key result areas (KRAs), performance indicators, and targets that guide the school's operational priorities for the school year.</p>
+    </div>
+    <div id="opcrfContent" class="reveal"><div class="loading-card">Loading OPCRF data...</div></div>
+    <div class="opcrf-legend reveal">
+      <div class="opcrf-legend-item"><span class="badge badge-green">On Track</span> — Target being met</div>
+      <div class="opcrf-legend-item"><span class="badge badge-blue">In Progress</span> — Activity ongoing</div>
+      <div class="opcrf-legend-item"><span class="badge badge-yellow">Needs Attention</span> — Requires intervention</div>
+      <div class="opcrf-legend-item"><span class="badge badge-gray">Not Started</span> — Not yet begun</div>
+    </div>
+  </div>
+  <footer id="footerOpcrf" class="site-footer"></footer>
+</section>
+
+<!-- ══════════════════════════════════════════
+     SCHOOL DATA
+══════════════════════════════════════════ -->
+<section id="data">
+  <div class="page-hero">
+    <div class="breadcrumb">Home / School Data</div>
+    <h1>School Data</h1>
+    <p>Enrollment figures, academic performance, and institutional statistics</p>
+  </div>
+  <div class="container section-content">
+    <div class="data-kpi-row reveal" id="kpiRow"><div class="loading-card">Loading...</div></div>
+
+    <!-- Quick Access Links -->
+    <div class="reveal" style="margin-bottom:2.5rem;">
+      <div class="data-card access-links-card">
+        <h3><img src="images/links-icon.svg" style="height:22px;vertical-align:middle;margin-right:8px;"/>Quick Access Links</h3>
+        <div class="access-links-grid" id="accessLinksGrid"><div class="loading-card">Loading links...</div></div>
+      </div>
+    </div>
+
+    <div class="data-grid reveal" id="dataGrid"><div class="loading-card">Loading data...</div></div>
+  </div>
+  <footer id="footerData" class="site-footer"></footer>
+</section>
+
+<!-- ══════════════════════════════════════════
+     NEWS & ANNOUNCEMENTS
+══════════════════════════════════════════ -->
+<section id="news">
+  <div class="page-hero">
+    <div class="breadcrumb">Home / News &amp; Announcements</div>
+    <h1>News &amp; Announcements</h1>
+    <p>Stay updated with the latest news, events, and official announcements</p>
+  </div>
+  <div class="container section-content">
+    <div class="announce-strip reveal" id="urgentStrip" style="display:none;">
+      <img src="images/megaphone.png" alt="" style="height:28px;flex-shrink:0;"/>
+      <div id="urgentText"></div>
+    </div>
+    <div id="newsContent" class="reveal"><div class="loading-card">Loading news...</div></div>
+  </div>
+  <footer id="footerNews" class="site-footer"></footer>
+</section>
+
+<!-- ══════════════════════════════════════════
+     FOOTER TEMPLATE
+══════════════════════════════════════════ -->
+<template id="footerTemplate">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="images/logo.png" alt="RDCIS Logo" style="width:60px;height:60px;object-fit:contain;border-radius:50%;margin-bottom:1rem;"/>
+        <div class="footer-brand-name">Rufo dela Cruz Integrated School</div>
+        <p>Tubod, Lanao del Norte — DepEd Region X<br/>Division of Lanao del Norte</p>
+        <div style="display:flex;gap:.75rem;margin-top:1rem;align-items:center;">
+          <img src="images/deped-logo.webp" alt="DepEd" style="height:36px;opacity:.8;"/>
+          <img src="images/deped-ldn.png"   alt="LDN"   style="height:36px;opacity:.8;"/>
+        </div>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="javascript:void(0)" onclick="showSection('home')">Home</a></li>
+          <li><a href="javascript:void(0)" onclick="showSection('about')">About Us</a></li>
+          <li><a href="javascript:void(0)" onclick="showSection('faculty')">Faculty &amp; Staff</a></li>
+          <li><a href="javascript:void(0)" onclick="showSection('opcrf')">OPCRF</a></li>
+          <li><a href="javascript:void(0)" onclick="showSection('data')">School Data</a></li>
+          <li><a href="javascript:void(0)" onclick="showSection('news')">News</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>DepEd Links</h4>
+        <ul>
+          <li><a href="https://www.deped.gov.ph" target="_blank">DepEd Central</a></li>
+          <li><a href="https://depedlanaodelnorte.com" target="_blank">DepEd Lanao del Norte</a></li>
+          <li><a href="javascript:void(0)">Division Office</a></li>
+          <li><a href="javascript:void(0)">DepEd Commons</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact Us</h4>
+        <ul>
+          <li id="ftAddress"><a href="javascript:void(0)">📍 Tubod, Lanao del Norte</a></li>
+          <li id="ftPhone"><a href="javascript:void(0)">📞 (xxx) xxx-xxxx</a></li>
+          <li id="ftEmail"><a href="javascript:void(0)">✉️ school@deped.gov.ph</a></li>
+          <li><a href="https://www.deped.gov.ph" target="_blank">🌐 DepEd Portal</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2025 Rufo dela Cruz Integrated School · Tubod, Lanao del Norte · Department of Education. All rights reserved.</div>
+      <div>Founded 1922 · Powered by Node.js</div>
+    </div>
+  </div>
+</template>
+
+<script src="script.js"></script>
+</body>
+</html>

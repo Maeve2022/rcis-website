@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Admin Panel — RDCIS</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Source+Sans+3:wght@300;400;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="admin.css"/>
+</head>
+<body>
+
+<!-- ── LOGIN SCREEN ── -->
+<div id="loginScreen" class="login-screen">
+  <div class="login-card">
+    <img src="images/logo.png" class="login-logo-img" alt="School Logo"/>
+    <h1>Admin Panel</h1>
+    <p>Rufo dela Cruz Integrated School</p>
+    <div class="form-group">
+      <label>Admin Password</label>
+      <input type="password" id="loginPass" placeholder="Enter password" onkeydown="if(event.key==='Enter') doLogin()"/>
+    </div>
+    <button class="btn-admin-primary" onclick="doLogin()">Login</button>
+    <p id="loginError" class="login-error" style="display:none;">❌ Wrong password. Try again.</p>
+    <a href="/" class="back-link">← Back to Website</a>
+  </div>
+</div>
+
+<!-- ── ADMIN DASHBOARD ── -->
+<div id="adminPanel" style="display:none;">
+
+  <!-- Sidebar -->
+  <aside class="admin-sidebar">
+    <div class="sidebar-brand">
+      <img src="images/logo.png" class="sidebar-logo-img" alt="Logo"/>
+      <div>
+        <div class="sidebar-title">RDCIS Admin</div>
+        <div class="sidebar-sub">Management Panel</div>
+      </div>
+    </div>
+    <nav class="sidebar-nav">
+      <a href="javascript:void(0)" class="sidebar-link active" onclick="showTab('announcements')">📢 Announcements</a>
+      <a href="javascript:void(0)" class="sidebar-link" onclick="showTab('faculty')">👩‍🏫 Faculty &amp; Staff</a>
+      <a href="javascript:void(0)" class="sidebar-link" onclick="showTab('opcrf')">📊 OPCRF</a>
+      <a href="javascript:void(0)" class="sidebar-link" onclick="showTab('enrollment')">📈 Enrollment Data</a>
+      <a href="javascript:void(0)" class="sidebar-link" onclick="showTab('quicklinks')">🔗 Quick Links</a>
+      <a href="javascript:void(0)" class="sidebar-link" onclick="showTab('schoolinfo')">🏫 School Info</a>
+    </nav>
+    <div class="sidebar-footer">
+      <a href="/" class="sidebar-link" style="color:#f0c96e;">🌐 View Website</a>
+      <a href="javascript:void(0)" class="sidebar-link" onclick="logout()" style="color:#e57373;">🔒 Logout</a>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="admin-main">
+    <div id="toast" class="toast" style="display:none;"></div>
+
+    <!-- ── ANNOUNCEMENTS TAB ── -->
+    <div id="tab-announcements" class="tab-content active">
+      <div class="tab-header">
+        <h2>📢 Announcements</h2>
+        <button class="btn-admin-primary" onclick="openModal('announcement')">+ New Announcement</button>
+      </div>
+      <div id="announcementsList" class="admin-list">Loading...</div>
+    </div>
+
+    <!-- ── FACULTY TAB ── -->
+    <div id="tab-faculty" class="tab-content">
+      <div class="tab-header">
+        <h2>👩‍🏫 Faculty &amp; Staff</h2>
+        <button class="btn-admin-primary" onclick="openModal('faculty')">+ Add Faculty</button>
+      </div>
+      <div id="facultyList" class="admin-list">Loading...</div>
+    </div>
+
+    <!-- ── OPCRF TAB ── -->
+    <div id="tab-opcrf" class="tab-content">
+      <div class="tab-header">
+        <h2>📊 OPCRF</h2>
+        <button class="btn-admin-primary" onclick="openModal('opcrf')">+ Add Indicator</button>
+      </div>
+      <div id="opcrfList" class="admin-list">Loading...</div>
+    </div>
+
+    <!-- ── ENROLLMENT TAB ── -->
+    <div id="tab-enrollment" class="tab-content">
+      <div class="tab-header"><h2>📈 Enrollment Data</h2></div>
+      <div class="admin-form-card" id="enrollmentForm">Loading...</div>
+    </div>
+
+    <!-- ── QUICK LINKS TAB ── -->
+    <div id="tab-quicklinks" class="tab-content">
+      <div class="tab-header">
+        <h2>🔗 Quick Access Links</h2>
+        <button class="btn-admin-primary" onclick="openModal('quicklink')">+ Add Link</button>
+      </div>
+      <div id="quickLinksList" class="admin-list">Loading...</div>
+    </div>
+
+    <!-- ── SCHOOL INFO TAB ── -->
+    <div id="tab-schoolinfo" class="tab-content">
+      <div class="tab-header"><h2>🏫 School Information</h2></div>
+      <div class="admin-form-card" id="schoolInfoForm">Loading...</div>
+    </div>
+  </main>
+</div>
+
+<!-- ══════════════════════════════════════════
+     MODALS
+══════════════════════════════════════════ -->
+<div id="modalOverlay" class="modal-overlay" onclick="closeModal()">
+  <div class="modal-box" onclick="event.stopPropagation()">
+    <div class="modal-header">
+      <h3 id="modalTitle">Add Item</h3>
+      <button class="modal-close" onclick="closeModal()">✕</button>
+    </div>
+    <div id="modalBody" class="modal-body"></div>
+  </div>
+</div>
+
+<script src="admin.js"></script>
+</body>
+</html>
